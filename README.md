@@ -48,12 +48,12 @@ A Python application designed to monitor user activity, detect timezone changes,
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/sakshi13042003/Python-Agent-Project.git
+   git clone https://github.com/soumyakumargupta/Workstatus-tracker-Python-Agent-.git
    ```
 
 2. **Navigate to the project directory**
    ```bash
-   cd Python-Agent-Project
+   cd Workstatus-tracker-Python-Agent-
    ```
 
 3. **Install dependencies**
